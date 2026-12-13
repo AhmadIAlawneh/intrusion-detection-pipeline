@@ -1,0 +1,26 @@
+classifier,candidate,parameters_json,candidate_count
+rf,base,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 100}",4
+rf,depth24_leaf2,"{""max_depth"": 24, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2, ""n_estimators"": 120}",4
+rf,depth16_half,"{""max_depth"": 16, ""max_features"": 0.5, ""min_samples_leaf"": 2, ""n_estimators"": 100}",4
+rf,depth32_leaf1,"{""max_depth"": 32, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 80}",4
+dt,base,{},3
+dt,depth18_leaf2,"{""max_depth"": 18, ""min_samples_leaf"": 2}",3
+dt,depth10_leaf5,"{""max_depth"": 10, ""min_samples_leaf"": 5}",3
+nb,base,"{""var_smoothing"": 1e-09}",3
+nb,smooth1e-7,"{""var_smoothing"": 1e-07}",3
+nb,smooth1e-6,"{""var_smoothing"": 1e-06}",3
+lr,base,"{""C"": 1.0}",3
+lr,C_0p3,"{""C"": 0.3}",3
+lr,C_3,"{""C"": 3.0}",3
+xgb,base,"{""learning_rate"": 0.3, ""max_depth"": 6, ""n_estimators"": 100}",3
+xgb,depth4_eta0p15,"{""learning_rate"": 0.15, ""max_depth"": 4, ""n_estimators"": 100}",3
+xgb,depth3_eta0p2,"{""learning_rate"": 0.2, ""max_depth"": 3, ""n_estimators"": 80}",3
+mlp,base,"{""alpha"": 0.0001, ""hidden_layer_sizes"": [64, 32]}",3
+mlp,alpha0p01,"{""alpha"": 0.01, ""hidden_layer_sizes"": [64, 32]}",3
+mlp,smaller,"{""alpha"": 0.001, ""hidden_layer_sizes"": [32, 16]}",3
+knn,base,"{""n_neighbors"": 5, ""weights"": ""uniform""}",3
+knn,neighbors9_dist,"{""n_neighbors"": 9, ""weights"": ""distance""}",3
+knn,neighbors15_dist,"{""n_neighbors"": 15, ""weights"": ""distance""}",3
+gb,base,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100}",3
+gb,smaller_depth2,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 60}",3
+gb,depth2_eta0p07,"{""learning_rate"": 0.07, ""max_depth"": 2, ""n_estimators"": 80}",3
